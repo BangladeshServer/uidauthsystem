@@ -3,7 +3,7 @@ set WEB_ADMIN_PASS=sddffdgdf
 
 ip http://127.0.0.1:8000
 npm run dev
-
+y
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
