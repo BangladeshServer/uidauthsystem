@@ -1,0 +1,12 @@
+set WEB_ADMIN_EMAIL=jubayer@gmail.com
+set WEB_ADMIN_PASS=sddffdgdf
+
+ip http://127.0.0.1:8000
+npm run dev
+
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+set WEB_ADMIN_EMAIL=owner@example.com
+set WEB_ADMIN_PASS=<password from SECURITY-ROTATION.md>
+uvicorn main:app --host 0.0.0.0 --port 8000
